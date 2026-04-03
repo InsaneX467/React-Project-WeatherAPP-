@@ -1,0 +1,84 @@
+.home .Heading{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.home .text{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 25px;
+    text-align: center;
+}
+.home button{
+    background-color: #38bdf8;
+    font-weight: bold;
+    padding: 10px;
+    color: black;
+    border-radius:5px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    position: fixed;
+    margin-left: 43%;
+}
+.home pre{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: large;
+    font-weight: bolder;
+}
+div{
+    padding: 20px;
+    margin: 10px 0;
+    color: #4ade90;
+    font-size: 20px;
+}
+.edu .Degree{
+    border-left: 3px solid #a855f7;
+}
+.edu .hs{
+    border-left: 3px solid #a855f7;
+    margin-left: 10px;
+}
+.edu .matric{
+    border-left: 3px solid #a855f7;
+    margin-left: 20px;
+}
+.skills ul{
+    padding: 0;
+}
+.skills li{
+    background-color: #1e293b;
+    margin: 8px;
+    padding: 10px;
+    border-radius: 5px;
+}
+.user{
+    background-color: #334155;
+    margin: 10px 0;
+    padding:10px;
+    border-radius: 5px;
+}
+input{
+    padding: 10px;
+    margin:0;
+    width: 450px;
+    border-radius: 5px;
+}
+button{
+    background-color: #facc15;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+}
+.output{
+    background-color: #334155;
+    margin: 10px 0;
+    padding:10px;
+    border-radius: 5px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 25px;
+}
+footer{
+    background-color: #1e293b;
+    color: #94a3b3;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
